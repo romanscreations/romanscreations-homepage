@@ -134,8 +134,8 @@ nav a {
 
 /* Mobile positions */
 nav a:has(#soundcloud) { top: 37%; left: 54%; }
-nav a:has(#instagram)  { top: 46%; left: 10%; }
-nav a:has(#tiktok)     { top: 45%; left: 42.5%; mix-blend-mode: screen; }
+nav a:has(#instagram)  { top: 45%; left: 9%; }
+nav a:has(#tiktok)     { top: 44%; left: 43%; mix-blend-mode: screen; }
 nav a:has(#youtube)    { top: 68%; left: 50.5%; }
 nav a:has(#beatstars)  { top: 92%; left: 3%; }
 
