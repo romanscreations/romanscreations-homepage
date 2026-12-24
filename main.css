@@ -10,12 +10,6 @@
   display: none;
 }
 
-@supports (-webkit-touch-callout: none) {
-  nav {
-    transform: translateY(18px);
-  }
-}
-
 #bg-video-small {
   display: block;
   position: fixed;
