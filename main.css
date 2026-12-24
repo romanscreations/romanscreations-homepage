@@ -133,11 +133,11 @@ nav a {
 }
 
 /* Mobile positions */
-nav a:has(#soundcloud) { top: 28%; left: 52%; }
-nav a:has(#instagram)  { top: 38%; left: 18%; }
-nav a:has(#tiktok)     { top: 36%; left: 34%; }
-nav a:has(#youtube)    { top: 62%; left: 53%; }
-nav a:has(#beatstars)  { top: 82%; left: 14%; }
+nav a:has(#soundcloud) { top: 36%; left: 54%; }
+nav a:has(#instagram)  { top: 48%; left: 15%; }
+nav a:has(#tiktok)     { top: 46%; left: 34%; }
+nav a:has(#youtube)    { top: 72%; left: 51%; }
+nav a:has(#beatstars)  { top: 88%; left: 11%; }
 
 #soundcloud {
   width: 40px;
