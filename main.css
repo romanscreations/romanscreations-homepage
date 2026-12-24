@@ -124,7 +124,8 @@ nav {
 }
 
 nav a {
-  position: absolute;
+  position: fixed;
+  z-index: 1;
   transform: translate(-50%, -50%);
 }
 
@@ -178,8 +179,8 @@ nav a:has(#beatstars)  { top: 92%; left: 3%; }
 footer {
   margin-top: auto;
   padding-top: 1rem;
-  padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
-  transform: none;
+  padding-bottom: calc(2.75rem + env(safe-area-inset-bottom));
+  transform: translateY(24px);
 }
 
 @media (min-width: 30em) {
