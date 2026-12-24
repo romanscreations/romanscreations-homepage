@@ -186,6 +186,7 @@ footer {
   margin-top: auto;
   padding-top: 1rem;
   padding-bottom: calc(1rem - 8px);
+  transform: translateY(8px);
 }
 
 @media (min-width: 30em) {
