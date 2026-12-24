@@ -154,7 +154,7 @@ nav {
 #youtube {
   position: fixed;
   top: 410px;
-  left: 180px;
+  left: 175px;
   opacity: 0.7;  
   width: 45px;
   height: 33px;
@@ -175,7 +175,7 @@ nav {
   mix-blend-mode: screen;
   position: fixed;
   top: 345px;
-  left: 89px;
+  left: 86px;
   width: 45px;
   height: 45px;
   opacity: 0.8;  
@@ -185,8 +185,8 @@ nav {
 footer {
   margin-top: auto;
   padding-top: 1rem;
-  padding-bottom: calc(1rem - 8px);
-  transform: translateY(8px);
+  padding-bottom: calc(1rem - 18px);
+  transform: translateY(18px);
 }
 
 @media (min-width: 30em) {
