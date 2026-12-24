@@ -154,7 +154,7 @@ nav {
 #youtube {
   position: fixed;
   top: 410px;
-  left: 183px;
+  left: 180px;
   opacity: 0.7;  
   width: 45px;
   height: 33px;
@@ -164,7 +164,7 @@ nav {
 #beatstars {
   position: fixed;
   top: 470px;
-  left: 17px;
+  left: 14px;
   width: 50px;
   height: 50px;
   opacity: 0.7;  
@@ -185,7 +185,7 @@ nav {
 footer {
   margin-top: auto;
   padding-top: 1rem;
-  padding-bottom: calc(1rem + 1px);
+  padding-bottom: calc(1rem - 2px);
 }
 
 @media (min-width: 30em) {
