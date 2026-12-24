@@ -13,10 +13,9 @@
 #bg-video-small {
   display: block;
   position: fixed;
-  top: 0;
-  left: 0;
+  inset: 0;
   width: 100vw;
-  height: 100vh;
+  height: 100dvh;
   object-fit: cover;
   z-index: -2;
 }
@@ -54,8 +53,9 @@ body {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  min-height: 100vh;
-  padding: 1.5rem;
+  min-height: 100dvh;
+  padding: 1.5rem 1.5rem calc(1.5rem + env(safe-area-inset-bottom));
+  overflow-x: hidden;
 }
 
 header,
@@ -115,88 +115,71 @@ a:active {
 }
 
 nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 1.5rem;
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  height: 260px;
   margin: auto 0;
-  padding: 1rem 0;
+  padding: 0;
+}
+
+nav a {
+  position: absolute;
+  transform: translate(-50%, -50%);
 }
 
 .floating-image {
-  width: 65px;
-  height: 65px;
   object-fit: contain;
-  opacity: 0.85;
 }
 
+/* Mobile positions */
+nav a:has(#soundcloud) { top: 28%; left: 52%; }
+nav a:has(#instagram)  { top: 38%; left: 18%; }
+nav a:has(#tiktok)     { top: 36%; left: 34%; }
+nav a:has(#youtube)    { top: 62%; left: 53%; }
+nav a:has(#beatstars)  { top: 82%; left: 14%; }
+
 #soundcloud {
-  position: fixed;
-  top: 326px;
-  left: 172px;
   width: 40px;
   height: 40px;
-  opacity: 0.7;  
+  opacity: 0.7;
   filter: sepia(100%) hue-rotate(145deg) saturate(150%) brightness(135%);
 }
 
 #instagram {
-  position: fixed;
-  top: 346px;
-  left: 33px;
   width: 45px;
   height: 45px;
-  opacity: 0.7;  
+  opacity: 0.7;
   filter: sepia(100%) hue-rotate(145deg) saturate(150%) brightness(165%);
 }
 
 #youtube {
-  position: fixed;
-  top: 406px;
-  left: 177px;
-  opacity: 0.7;  
   width: 45px;
   height: 33px;
+  opacity: 0.7;
   filter: sepia(100%) hue-rotate(145deg) saturate(150%) brightness(185%);
 }
 
 #beatstars {
-  position: fixed;
-  top: 466px;
-  left: 14px;
   width: 50px;
   height: 50px;
-  opacity: 0.7;  
+  opacity: 0.7;
   filter: invert(100%) sepia(100%) hue-rotate(145deg) saturate(150%) brightness(165%);
 }
 
 #tiktok {
-  mix-blend-mode: screen;
-  position: fixed;
-  top: 341px;
-  left: 88px;
   width: 45px;
   height: 45px;
-  opacity: 0.8;  
+  mix-blend-mode: screen;
+  opacity: 0.8;
   filter: sepia(100%) hue-rotate(145deg) saturate(150%) brightness(175%);
 }
 
 footer {
   margin-top: auto;
   padding-top: 1rem;
-  padding-bottom: calc(1.25rem + env(safe-area-inset-bottom));
+  padding-bottom: calc(2.75rem + env(safe-area-inset-bottom));
   transform: none;
-}
-
-nav {
-  position: relative;
-  width: 100%;
-  min-height: 260px;
-}
-
-nav a {
-  position: absolute;
 }
 
 @media (min-width: 30em) {
@@ -221,10 +204,9 @@ nav a {
   #bg-video {
     display: block;
     position: fixed;
-    top: 0;
-    left: 0;
+    inset: 0;
     width: 100vw;
-    height: 100vh;
+    height: 100dvh;
     object-fit: cover;
     z-index: -2;
   }
@@ -235,6 +217,7 @@ nav a {
 
   body {
     padding: 2rem;
+    min-height: 100dvh;
   }
 
   main {
@@ -261,18 +244,37 @@ nav a {
     gap: 2.5em;
   }
 
-footer {
+  nav {
+    position: static;
+    width: auto;
+    max-width: none;
+    height: auto;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav a {
+    position: fixed;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Match the good desktop frame (image_298976.jpg) */
+  nav a:has(#instagram)  { top: 59%; left: 16.5%; }
+  nav a:has(#youtube)    { top: 86%; left: 30.5%; }
+  nav a:has(#soundcloud) { top: 83%; left: 46%; }
+  nav a:has(#beatstars)  { top: 71%; left: 50.5%; }
+  nav a:has(#tiktok)     { top: 61%; left: 71%; mix-blend-mode: screen; }
+
+  footer {
     position: fixed;
     left: 0;
-    bottom: -10px;
+    bottom: 20px;
     width: 100%;
     padding-top: 0;
+    padding-bottom: 0;
   }
 
   #soundcloud {
-    position: fixed;
-    top: 655px;
-    left: 630px;
     width: 100px;
     height: 100px;
     opacity: 0.7;
@@ -280,9 +282,6 @@ footer {
   }
 
   #instagram {
-    position: fixed;
-    top: 415px;
-    left: 205px;
     width: 110px;
     height: 110px;
     opacity: 0.7;
@@ -290,9 +289,6 @@ footer {
   }
 
   #youtube {
-    position: fixed;
-    top: 695px;
-    left: 410px;
     width: 100px;
     height: 70px;
     opacity: 0.7;
@@ -300,9 +296,6 @@ footer {
   }
 
   #beatstars {
-    position: fixed;
-    top: 545px;
-    left: 730px;
     width: 75px;
     height: 75px;
     opacity: 0.8;
@@ -310,9 +303,6 @@ footer {
   }
 
   #tiktok {
-    position: fixed;
-    top: 455px;
-    left: 1032px;
     width: 100px;
     height: 100px;
     opacity: 0.7;
