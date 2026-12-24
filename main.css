@@ -185,8 +185,18 @@ nav {
 footer {
   margin-top: auto;
   padding-top: 1rem;
-  padding-bottom: calc(1rem - 20px);
-  transform: translateY(20px);
+  padding-bottom: calc(1.25rem + env(safe-area-inset-bottom));
+  transform: none;
+}
+
+nav {
+  position: relative;
+  width: 100%;
+  min-height: 260px;
+}
+
+nav a {
+  position: absolute;
 }
 
 @media (min-width: 30em) {
