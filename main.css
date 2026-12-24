@@ -133,10 +133,10 @@ nav a {
 }
 
 /* Mobile positions */
-nav a:has(#soundcloud) { top: 37%; left: 54%; }
+nav a:has(#soundcloud) { top: 37%; left: 54.5%; }
 nav a:has(#instagram)  { top: 45%; left: 9%; }
-nav a:has(#tiktok)     { top: 44%; left: 43%; mix-blend-mode: screen; }
-nav a:has(#youtube)    { top: 68%; left: 50.5%; }
+nav a:has(#tiktok)     { top: 44%; left: 43.5%; mix-blend-mode: screen; }
+nav a:has(#youtube)    { top: 68%; left: 50%; }
 nav a:has(#beatstars)  { top: 92%; left: 3%; }
 
 #soundcloud {
@@ -178,7 +178,7 @@ nav a:has(#beatstars)  { top: 92%; left: 3%; }
 footer {
   margin-top: auto;
   padding-top: 1rem;
-  padding-bottom: calc(2.75rem + env(safe-area-inset-bottom));
+  padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
   transform: none;
 }
 
