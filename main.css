@@ -139,7 +139,7 @@ nav a {
 /* Mobile positions */
 nav a:has(#soundcloud) { top: 35%; left: 54.5%; }
 nav a:has(#instagram)  { top: 43%; left: 9%; }
-nav a:has(#tiktok)     { top: 44%; left: 43.5%; mix-blend-mode: screen; }
+nav a:has(#tiktok)     { top: 42%; left: 43.5%; mix-blend-mode: screen; }
 nav a:has(#youtube)    { top: 66%; left: 50%; }
 nav a:has(#beatstars)  { top: 90%; left: 3%; }
 
