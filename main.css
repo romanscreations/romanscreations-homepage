@@ -122,8 +122,8 @@ nav {
   position: relative;
   width: 100%;
   max-width: 420px;
-  height: 260px;
-  margin: 0.5rem auto 0;
+  height: min(260px, 30svh);
+  margin: auto auto 1rem;
   padding: 0;
 }
 
