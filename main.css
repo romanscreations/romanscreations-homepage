@@ -137,11 +137,11 @@ nav a {
 }
 
 /* Mobile positions */
-nav a:has(#soundcloud) { top: 43%; left: 54.5%; }
-nav a:has(#instagram)  { top: 53%; left: 9%; }
-nav a:has(#tiktok)     { top: 52%; left: 43.5%; mix-blend-mode: screen; }
-nav a:has(#youtube)    { top: 81%; left: 50%; }
-nav a:has(#beatstars)  { top: 106%; left: 3%; }
+nav a:has(#soundcloud) { top: 41%; left: 54.5%; }
+nav a:has(#instagram)  { top: 51%; left: 9%; }
+nav a:has(#tiktok)     { top: 50%; left: 43.5%; mix-blend-mode: screen; }
+nav a:has(#youtube)    { top: 79%; left: 50%; }
+nav a:has(#beatstars)  { top: 107%; left: 3%; }
 
 #soundcloud {
   width: 40px;
